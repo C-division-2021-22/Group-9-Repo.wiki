@@ -7,3 +7,15 @@
 |3.|**RECHAL GADVI**|ELECTRONICS AND COMMUNICATION|READING NOVELS,INSTRUMENTAL PLAYING|BELGAVI|![image](https://user-images.githubusercontent.com/105495195/168646121-9a4fcaa9-0374-4420-a3de-3435de832f43.png)
 |4.|**GULSHAN KUMAR**|COMPUTER SCIENCE & ENGINEERING|TRAVELLING|CHATRA|![photo_2021-04-13_18-21-34](https://user-images.githubusercontent.com/105659903/168949270-edd3dc30-e915-4f7c-a32c-1e939cceb653.jpg)|
 
+# Drill Bit Dispenser Machine
+## Need Statement
+Thinkering lab is in need of automatic drill bit dispenser machine 
+## Question and Answer 
+### OBJECTIVES
+|SI NO.|QUESTION|ANSWERS|QBJECTIVE|
+|------|--------|-------|---------|
+|1.|**Should the machine be automatic?**|Automatic|Objective|
+|2.|**what type of materials should be used?**|light weight|Objective|
+|3.|**What material should the machine sort**|sort drill bits of different size|Objective|
+|4.|**The machine should be fixed or portable**|portable|Objective|
+
