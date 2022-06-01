@@ -9,13 +9,13 @@
 
 # Drill Bit Dispenser Machine
 ## Need Statement
-Thinkering lab is in need of automatic drill bit dispenser machine 
-## Question and Answer 
+Thinkering lab is in need of automatic drill bit "dispensing machine"
+## Question and Answers 
 ### OBJECTIVES
 |SI NO.|QUESTION|ANSWERS|QBJECTIVE|
 |------|--------|-------|---------|
 |1.|**Should the machine be automatic?**|Automatic|Objective|
-|2.|**what type of materials should be used?**|light weight|Objective|
-|3.|**What material should the machine sort**|sort drill bits of different size|Objective|
-|4.|**The machine should be fixed or portable**|portable|Objective|
+|2.|**What type of materials should be used?**|Light weight|Objective|
+|3.|**What material should the machine sort**|Sort drill bits of different size|Objective|
+|4.|**The machine should be fixed or portable**|Portable|Objective|
 
