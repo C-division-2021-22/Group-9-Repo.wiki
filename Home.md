@@ -19,7 +19,8 @@ OBJECTIVES
 |3.|**What material should the machine sort**|Sort drill bits of different size|Objective|
 |4.|**The machine should be fixed or portable**|Portable|Objective|
 |5.|**It should be aesthetic to look**|yes|Objective|
-### FUNCTIONS
+
+FUNCTIONS
 |SI NO.|QUESTIONS|ANSWERS|FUNCTION|
 |------|---------|-------|--------|
 |1.|**Should the drill bits have to indicate the error in it?**|Yes|Function|
