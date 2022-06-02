@@ -33,3 +33,10 @@ Thinkering lab is in need of automatic drill bit "dispensing machine"
 |6.|**Should it be user friendly?**|Yes|Function|
 |7.|**Does the machine should contain the feature of sensing the drill bits?**|Yes|Function|
 
+2.3 CONSTRAINTS
+|SI NO.|QUESTIONS|ANSWERS|CONSTRAINTS|
+|------|---------|-------|-----------|
+|1.|**What should be the colour of drill bits?**|silver and red colour drill bits|Constraints|
+|2.|**What shpuld be the size of machine?**|Dimensions:2ft*2ft*2ft|Constraints|
+|3.|**How many drill bit it should be provide?**|minimum 3type of drill bits|Constarints|
+|4.|**How much the machine should cost?**|
