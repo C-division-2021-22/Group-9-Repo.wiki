@@ -18,4 +18,4 @@ Thinkering lab is in need of automatic drill bit "dispensing machine"
 |2.|**What type of materials should be used?**|Light weight|Objective|
 |3.|**What material should the machine sort**|Sort drill bits of different size|Objective|
 |4.|**The machine should be fixed or portable**|Portable|Objective|
-
+|5.|**It should be aesthetic to look**|yes|Objective|
