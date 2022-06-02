@@ -42,3 +42,5 @@ Thinkering lab is in need of automatic drill bit "dispensing machine"
 |4.|**How much the machine should cost?**|within 4000|Constraints|
 |5.|**How many materials are sorted at a time**|atleast 10 to 15 materials|Constraints|
 |6.|**what should be the max weight of the machine?**|with in 3kg|Constarints| 
+|7.|**How many compartments you need to stoar?**|3 compartments|Constraints|
+|8.|**What are the size of drill bits you need?**|3mm,4mm,5mm|Constraints| 
