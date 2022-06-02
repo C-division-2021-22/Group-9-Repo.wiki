@@ -39,4 +39,6 @@ Thinkering lab is in need of automatic drill bit "dispensing machine"
 |1.|**What should be the colour of drill bits?**|silver and red colour drill bits|Constraints|
 |2.|**What shpuld be the size of machine?**|Dimensions:2ft*2ft*2ft|Constraints|
 |3.|**How many drill bit it should be provide?**|minimum 3type of drill bits|Constarints|
-|4.|**How much the machine should cost?**|
+|4.|**How much the machine should cost?**|within 4000|Constraints|
+|5.|**How many materials are sorted at a time**|atleast 10 to 15 materials|Constraints|
+|6.|**what should be the max weight of the machine?**|with in 3kg|Constarints| 
