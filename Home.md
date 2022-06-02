@@ -1,4 +1,5 @@
-# Introduction of the group-9
+# 1.Introduction of the group-9
+
 ## Group mentor=Kunjan Shinde
 |SI NO.|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |------|----|------|-------|-------|-----|
@@ -7,11 +8,12 @@
 |3.|**RECHAL GADVI**|ELECTRONICS AND COMMUNICATION|READING NOVELS,INSTRUMENTAL PLAYING|BELGAVI|![image](https://user-images.githubusercontent.com/105495195/168646121-9a4fcaa9-0374-4420-a3de-3435de832f43.png)
 |4.|**GULSHAN KUMAR**|COMPUTER SCIENCE & ENGINEERING|TRAVELLING|CHATRA|![photo_2021-04-13_18-21-34](https://user-images.githubusercontent.com/105659903/168949270-edd3dc30-e915-4f7c-a32c-1e939cceb653.jpg)|
 
-# Drill Bit Dispenser Machine
+ # 2.PROBLEM DEFINITION
+## Drill Bit Dispenser Machine
 Need Statement
 Thinkering lab is in need of automatic drill bit "dispensing machine"
-###  Question and Answers 
-OBJECTIVES
+###   Question and Answers 
+2.1 OBJECTIVES
 |SI NO.|QUESTION|ANSWERS|QBJECTIVE|
 |------|--------|-------|---------|
 |1.|**Should the machine be automatic?**|Automatic|Objective|
@@ -20,7 +22,7 @@ OBJECTIVES
 |4.|**The machine should be fixed or portable**|Portable|Objective|
 |5.|**It should be aesthetic to look**|yes|Objective|
 
-FUNCTIONS
+2.2 FUNCTIONS
 |SI NO.|QUESTIONS|ANSWERS|FUNCTION|
 |------|---------|-------|--------|
 |1.|**Should the drill bits have to indicate the error in it?**|Yes|Function|
