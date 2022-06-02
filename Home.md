@@ -8,10 +8,10 @@
 |4.|**GULSHAN KUMAR**|COMPUTER SCIENCE & ENGINEERING|TRAVELLING|CHATRA|![photo_2021-04-13_18-21-34](https://user-images.githubusercontent.com/105659903/168949270-edd3dc30-e915-4f7c-a32c-1e939cceb653.jpg)|
 
 # Drill Bit Dispenser Machine
-## Need Statement
+Need Statement
 Thinkering lab is in need of automatic drill bit "dispensing machine"
-## Question and Answers 
-### OBJECTIVES
+###  Question and Answers 
+OBJECTIVES
 |SI NO.|QUESTION|ANSWERS|QBJECTIVE|
 |------|--------|-------|---------|
 |1.|**Should the machine be automatic?**|Automatic|Objective|
@@ -19,3 +19,14 @@ Thinkering lab is in need of automatic drill bit "dispensing machine"
 |3.|**What material should the machine sort**|Sort drill bits of different size|Objective|
 |4.|**The machine should be fixed or portable**|Portable|Objective|
 |5.|**It should be aesthetic to look**|yes|Objective|
+### FUNCTIONS
+|SI NO.|QUESTIONS|ANSWERS|FUNCTION|
+|------|---------|-------|--------|
+|1.|**Should the drill bits have to indicate the error in it?**|Yes|Function|
+|2.|**How the machine should be powered?**|Electrically powered|Function|
+|3.|**How precise should be the machine?**|Accurate|Function|
+|4.|**What should be the durability of the machine?**|1year6 months|Function|
+|5.|**Wheels for movement?**|Movement(easy to carry)|Function|
+|6.|**Should it be user friendly?**|Yes|Function|
+|7.|**Does the machine should contain the feature of sensing the drill bits?**|Yes|Function|
+
