@@ -1,4 +1,5 @@
 # Power Calculations 
-|slno|Component |No of components |
+|SL.NO|Component |No of components |
 |----|----------|-----------------|
-|01|**sevo**|01|
+|01|**Servo Motor**|01|
+|02|**Stepper Motor**|01|
