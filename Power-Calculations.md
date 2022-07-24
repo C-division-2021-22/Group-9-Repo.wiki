@@ -34,8 +34,14 @@
 |02|IR Sensorx3|40Amp|5V|
 |03|Servo motor|650Amp|5V|
 |04|Stepper motor|    |12V|
-For 5V:-
-Total current=100+120+650
-             =870Amp
+
+
+## For 5V:-
+Total current = 100+120+650
+              = 870Amp
+We require 1Amp 5V Adapter.
+
+## For 12V:-
+Total current = 
 
 
