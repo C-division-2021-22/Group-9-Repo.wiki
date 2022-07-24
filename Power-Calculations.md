@@ -37,8 +37,10 @@
 
 
 ## For 5V:-
-Total current = 100+120+650
-              = 870Amp
+Total current = 100+120+650.
+
+              = 870Amp.
+
 We require 1Amp 5V Adapter.
 
 ## For 12V:-
