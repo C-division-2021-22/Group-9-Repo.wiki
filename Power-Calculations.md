@@ -28,5 +28,9 @@
 #### But next available stepper motor is of torque        Kg-cm and that motor is 
 #
 ## POWER CALCULATIONS
-
+|SL.NO|COMPONENTS|CURRENT(Amp)|VOLTAGE(Volts)|
+|-----|----------|------------|---------------|
+|01|Arduino|100Amp|5V|
+|02|IR Sensorx3|40Amp|5V|
+|
 
