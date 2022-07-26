@@ -7,12 +7,12 @@
 ### For Servo Motor 
 #### Mass of each drill bit (max mass i.e. mass of drill bit of 5mm) , m = 0.050g
 #### Coefficient of friction between steel and acrylic sheet , μ = 0.45
-#### Perpendicular distance for operation ,r = 7 cm
+#### Perpendicular distance for operation ,r = 12cm
 #### Since Horizontal force , F = μ*m*g N or μ*m Kg
 #### Therefore  Force , F = 0.045*0.050 Kg  = 0.0225 Kg
-#### Since Torque , τ = F*r =.0225*7 Kg-cm = 0.1575 Kg-cm
-#### Considering Factor Of Safety as 1.2 , New torque τFOS = 0.1575*1.2 Kg-cm = 0.189 Kg-cm
-#### i.e. we require servo motor of torque 0.189 Kg-cm
+#### Since Torque , τ = F*r =.0225 *12 Kg-cm = 0.306 Kg-cm
+#### Considering Factor Of Safety as 1.2 , New torque τFOS = 0.306*1.2 Kg-cm = 0.3672 Kg-cm
+#### i.e. we require servo motor of torque 0.3672 Kg-cm
 #### But next available servo motor is of torque 1.2 Kg-cm and that motor is   TOWER PRO SG-90 .
 #### Hence we decide to chose TOWER PRO SG-90 .
 #
