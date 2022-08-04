@@ -1,4 +1,4 @@
-# 6.Power Calculations 
+6.#Power Calculations 
 |SL.NO| Component |No of components |
 |-----|----------|-----------------|
 |01|**DC Motor**|03|
