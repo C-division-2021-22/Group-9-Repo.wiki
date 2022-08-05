@@ -4,7 +4,7 @@
 |01|**DC Motor**|03|
 |02|**Arduino**|01|
 |03|**Relay**|03|
-|04|**Push button**|03|
+|04|**Ultrasonic  sensor**|03|
 ## TORQUE CALCULATIONS
 ### For DC Motor 
 #### Mass of each drill bit (max mass i.e. mass of drill bit of 12mm) , m = 0.100g
@@ -24,7 +24,7 @@
 |-----|----------|------------|---------------|
 |01|Arduino|100Amp|5V|
 |02|DC motor * 3|350Amp|5V|
-|03|Push Button *3|40Amp|5V|
+|03|Ultrasonic Sensors *3|40Amp|5V|
 
 
 
