@@ -37,7 +37,9 @@ We require 1.5Amp 5V Adapter.
 
 ## For 12 V:-
 Total current = 350*3
+
               = 1050 mAmp.
+
 We require 1.5Amp 12V Adapter.
 
 
