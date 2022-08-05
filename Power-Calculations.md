@@ -20,18 +20,18 @@
 #### Hence we decide to chose Three DC Motor of 60 rpm .
 
 ## POWER CALCULATIONS
-|SL.NO|COMPONENTS|CURRENT(Amp)|VOLTAGE(Volts)|
+|SL.NO|COMPONENTS|CURRENT(Milli Ampere)|VOLTAGE(Volts)|
 |-----|----------|------------|---------------|
-|01|Arduino|100Amp|5V|
-|02|DC motor * 3|350Amp|5V|
-|03|Ultrasonic Sensors *3|40Amp|5V|
+|01|Arduino|100mAmp|5V|
+|02|DC motor * 3|350mAmp|5V|
+|03|Ultrasonic Sensors *3|40mAmp|5V|
 
 
 
 ## For 5V:-
 Total current = 100+350 *3+40 *3
 
-              = 1270Amp.
+              = 1270 mAmp.
 
 We require 1.5Amp 5V Adapter.
 
