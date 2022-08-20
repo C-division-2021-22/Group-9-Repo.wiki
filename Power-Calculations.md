@@ -1,6 +1,6 @@
-6.  Power Calculations 
+#  Power Calculations 
 |SL.NO| Component |No of components |
-|-----|----------|-----------------|
+|-----|-----------|-----------------|
 |01|**DC Motor**|03|
 |02|**Arduino**|01|
 |03|**Relay**|03|
