@@ -4,7 +4,8 @@
 |01|**DC Motor**|03|
 |02|**Arduino**|01|
 |03|**Relay**|03|
-|04|**IR Sensor **|03|
+|04|**IR Sensor**|03|
+|05|**LD**|01|
 ## TORQUE CALCULATIONS
 ### For DC Motor 
 #### Mass of each drill bit (max mass i.e. mass of drill bit of 12mm) , m = 0.100g
